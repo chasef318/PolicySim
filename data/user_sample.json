@@ -1,0 +1,99 @@
+{
+    "ID": "24212655",
+    "profile": {
+      "id": "24212655",
+      "id_str": "24212655",
+      "name": "Carrie Nahabedian", 
+      "screen_name": "cnaha",
+      "location": "Chicago, Illinois",
+      "profile_location": "None",
+      "description": "James Beard Award winning and Michelin starred chef of the late & great NAHA, and French inspired Brindille. Local Chicago gal who loves our great city!",
+      "url": "https://t.co/SqmwEYtnPD",
+      "entities": {
+        "url": {
+          "urls": [
+            {
+              "url": "https://t.co/SqmwEYtnPD",
+              "expanded_url": "http://brindille-chicago.com/",
+              "display_url": "brindille-chicago.com",
+              "indices": [0, 23]
+            }
+          ]
+        },
+        "description": {
+          "urls": []
+        }
+      },
+      "protected": "False",
+      "followers_count": "3756",
+      "friends_count": "326",
+      "listed_count": "155",
+      "created_at": "Fri Mar 13 17:40:15 +0000 2009",
+      "favourites_count": "59",
+      "utc_offset": "None",
+      "time_zone": "None",
+      "geo_enabled": "True",
+      "verified": "False",
+      "statuses_count": "1020",
+      "lang": "None",
+      "contributors_enabled": "False",
+      "is_translator": "False",
+      "is_translation_enabled": "False",
+      "profile_background_color": "C0DEED",
+      "profile_background_image_url": "http://abs.twimg.com/images/themes/theme1/bg.png",
+      "profile_background_image_url_https": "https://abs.twimg.com/images/themes/theme1/bg.png",
+      "profile_background_tile": "False",
+      "profile_image_url": "http://pbs.twimg.com/profile_images/985975988365471744/qpFhimDu_normal.jpg",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/985975988365471744/qpFhimDu_normal.jpg",
+      "profile_link_color": "1DA1F2",
+      "profile_sidebar_border_color": "C0DEED",
+      "profile_sidebar_fill_color": "DDEEF6",
+      "profile_text_color": "333333",
+      "profile_use_background_image": "True",
+      "has_extended_profile": "False",
+      "default_profile": "True",
+      "default_profile_image": "False"
+    },
+    "tweet": [
+      "RT @dominiquecrenn: So much negativity and gossip in this world.\nHere is a quote of the day\n““Be less curious about people and more curiou…",
+      "@dominiquecrenn Now this is truth!👩🏻‍🍳👩🏻‍🍳",
+      "\u2066@realDonaldTrump\u2069 🇺🇸🇺🇸🇺🇸🇺🇸I need a trip to Paris! When can we go to Europe please!!! 🇫🇷🇫🇷🇫🇷🇫🇷 https://t.co/MWy1FBFWCx",
+      "@John_Kass @whitesox Because he is a CUBS fan! 🇺🇸🇺🇸🇺🇸",
+      "RT @Lawrence: I mailed a birthday card with a 1st class stamp at a Post Office on July 28 hoping for delivery on August 1.\n\nIt arrived tod…",
+      "The beginning of the end .... https://t.co/Qqtvty97ZU",
+      "@JoeBiden Vote!!🇺🇸🇺🇸🇺🇸🇺🇸",
+      "@DanielBoulud Thanks for sharing! We all look forward to the next step 👩🏻‍🍳👩🏻‍🍳👩🏻‍🍳🙏",
+      "College students experienced trauma symptoms after Trump's election, study says\nhttps://t.co/T7v1qCLRYd",
+      "Just finished the 4*. Review of next restaurant , stunning! I still remember my first meal at Alinea and those exceptional creations. I see a JBF award in @Jennertomaska your star shines strong...@NextRestaurant @Gachatz",
+      "Getting ready for the big event in Houston...#kickhungerchallenge #86hunger #naha #TNFL @… https://t.co/FW0firJvdM",
+      "Super Bowl brings out all the hardware.\n#chicagobears  Shaun Gayle 1985 @ University of Houston https://t.co/ozmVB8Qb26"
+    ],
+    "neighbor": {
+      "following": [
+        "22163436",
+        "22822903",
+        "18079567",
+        "95073890",
+        "23073321",
+        "15907720",
+        "46304507",
+        "70796498",
+        "36218435",
+        "16343974"
+      ],
+      "follower": [
+        "3119634621",
+        "2303521501",
+        "789770725",
+        "1630282718",
+        "2157978521",
+        "1066786933",
+        "35251985",
+        "710952619",
+        "219080757",
+        "270466514"
+      ]
+    },
+    "domain": ["Politics"]
+  }
+  
