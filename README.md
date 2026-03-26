@@ -60,9 +60,6 @@ cp .env.example .env
 ```bash
 # Twitter 20 数据集，立场检测任务
 python main.py --dataset twitter20 --num 50 --setting stance
-
-# 误信息传播任务
-python main.py --dataset twitter20 --num 50 --setting misinformation
 ```
 
 ## 参数说明

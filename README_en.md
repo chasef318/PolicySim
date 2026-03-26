@@ -60,8 +60,6 @@ cp .env.example .env
 # Twitter 20 dataset, stance detection task
 python main.py --dataset twitter20 --num 50 --setting stance
 
-# Misinformation propagation task
-python main.py --dataset twitter20 --num 50 --setting misinformation
 ```
 
 ## Parameters
